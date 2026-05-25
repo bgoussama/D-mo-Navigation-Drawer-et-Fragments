@@ -15,6 +15,14 @@ Ce lab introduit les bases de la navigation modulaire sous Android :
 - Transactions de fragments (`replace`, `commit`)
 - Personnalisation du menu et des icônes vectorielles
 
+## Démo vidéo
+
+
+
+https://github.com/user-attachments/assets/6d7c3547-c61e-4d3d-879a-cfe65880b844
+
+
+
 ## Fonctionnalités
 
 | Menu item      | Fragment        | Description                        |
